@@ -1,0 +1,5 @@
+{
+     "rewrites": [
+       { "source": "/", "destination": "/spicemas2027_final_2.html" }
+     ]
+   }
